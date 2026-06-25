@@ -1,0 +1,86 @@
+# =============================================================================
+# Git Ignore Configuration for QNX Anesthesia Gas Monitor (AGM) Project
+# =============================================================================
+
+# --- QNX Build Artifacts & Dependency Files ---
+*.o
+*.a
+*.so
+*.so.*
+*.pinfo
+*.d
+*.gcda
+*.gcno
+gmon.out
+
+# --- QNX Binary Output Directories ---
+bin/
+build/
+o/
+o.le/
+o.le.v7/
+o.le.v7.g/
+a/
+
+# --- QNX Momentics IDE / Eclipse Project Files ---
+# Note: Eclipse files are ignored by default. If you need to share workspace configurations, 
+# you can comment these out or track them explicitly.
+.project
+.cproject
+.settings/
+.launches/
+
+# --- Other IDE & Editor Configs ---
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# JetBrains (CLion, etc.)
+.idea/
+*.iws
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# Sublime / Atom / Vim / Emacs
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# --- Operating System Artifacts ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# --- Logs & Performance Snapshots ---
+*.log
+logs/
+metrics.log
+
+# --- QNX SDK / License / Local Environments ---
+qnxsdp-env.sh
+*.lic
+*.env
+*.env.local
+*.env.production
+*.env.development
+*.env.staging
+config/secrets.*
+*.pem
+*.key
+*.cert
